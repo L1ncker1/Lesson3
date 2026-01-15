@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="15b503db-6e09-4895-9e84-5d10e4bab6e1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Lesson1/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lesson2/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lesson3/Lesson3.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lesson3/index.js" afterDir="false" />
-    </list>
+    <list default="true" id="15b503db-6e09-4895-9e84-5d10e4bab6e1" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -62,7 +57,7 @@
       <option name="presentableId" value="Default" />
       <updated>1768508739226</updated>
       <workItem from="1768508740077" duration="671000" />
-      <workItem from="1768509432401" duration="516000" />
+      <workItem from="1768509432401" duration="1901000" />
     </task>
     <servers />
   </component>
